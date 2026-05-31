@@ -94,7 +94,7 @@ Existing lip-sync tools (Rhubarb, Wav2Lip, Azure TTS visemes) are built for Engl
 
 ```bash
 # Clone
-git clone https://github.com/your-org/indic-viseme.git
+git clone https://github.com/allen1407/indic-viseme.git
 
 # No npm install needed — zero dependencies
 ```
