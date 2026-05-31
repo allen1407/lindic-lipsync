@@ -301,6 +301,6 @@ If you use this in research:
 @software{indic_viseme_2025,
   title  = {indic-viseme: Phoneme-to-viseme mapping for 22 Indian languages},
   year   = {2025},
-  url    = {https://github.com/your-org/indic-viseme}
+  url    = {https://github.com/allen1407/indic-viseme}
 }
 ```
